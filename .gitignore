@@ -1,0 +1,236 @@
+# ============================================================
+# 版本库只接受 DNA、人格模板与目录结构的改动。
+# 代码、画像、记忆、场景、本机配置与密钥一律留在本机。
+# 规则见 DNA/铁律.md「版本库边界」。
+# ============================================================
+
+# --- 人格实例：整体不入库 ---
+# 画像是你是谁，记忆是你的经历，场景是你的处境，配置里有你的坐标与号码。
+personality/*/
+!personality/_template/
+
+# --- 密钥与运行态：任何位置都不入库 ---
+*secrets.env
+personality/_template/short-term/logs/*
+personality/_template/short-term/cache/*
+!personality/_template/short-term/logs/.gitkeep
+!personality/_template/short-term/cache/.gitkeep
+
+# ============================================================
+# 彩蛋：这个仓库不收代码，一个后缀都不收。
+#
+# 铁律第一条说「数据定义行为，代码只是粘合剂」——这句话在这里兑现：
+# 粘合剂不进版本库。下面这张名单是完整的，也不通融。
+#
+# 不是洁癖。有代码进来，人格就不再只由数据构成：后来读它的人，
+# 会分不清哪几行是「这个人」，哪几行只是这台机器上的手艺。
+# 引擎与脚本请留在本机 brain/ 与 tools/ 下，那两个目录只提交 README。
+#
+# 想给某个后缀开例外？先回去读一遍 DNA/铁律.md，再决定。
+# ============================================================
+
+# --- 脚本与编程语言 ---
+*.py
+*.pyw
+*.pyi
+*.pyx
+*.pxd
+*.pyc
+*.pyo
+*.pyd
+*.pyz
+*.js
+*.mjs
+*.cjs
+*.jsx
+*.ts
+*.mts
+*.cts
+*.tsx
+*.java
+*.class
+*.jar
+*.kt
+*.kts
+*.scala
+*.groovy
+*.gradle
+*.c
+*.h
+*.cc
+*.cpp
+*.cxx
+*.hpp
+*.hh
+*.hxx
+*.m
+*.mm
+*.cs
+*.fs
+*.vb
+*.go
+*.rs
+*.swift
+*.dart
+*.lua
+*.pl
+*.pm
+*.r
+*.jl
+*.ex
+*.exs
+*.erl
+*.hs
+*.clj
+*.cljs
+*.scm
+*.nim
+*.zig
+*.v
+*.sol
+*.asm
+*.s
+*.rb
+*.rake
+*.php
+*.phar
+*.tcl
+*.awk
+*.sed
+*.sh
+*.bash
+*.zsh
+*.fish
+*.ksh
+*.csh
+*.tcsh
+*.ps1
+*.psm1
+*.psd1
+*.bat
+*.cmd
+*.vbs
+*.wsf
+*.sql
+*.plsql
+*.ipynb
+*.html
+*.htm
+*.css
+*.scss
+*.sass
+*.less
+*.styl
+*.vue
+*.svelte
+*.astro
+*.ejs
+*.hbs
+*.pug
+
+# --- 构建与包管理：它们也是代码 ---
+Makefile
+makefile
+GNUmakefile
+CMakeLists.txt
+*.cmake
+meson.build
+*.mk
+*.make
+Dockerfile
+Dockerfile.*
+docker-compose*.yml
+docker-compose*.yaml
+*.toml
+*.lock
+*.mod
+*.sum
+*.sbt
+pom.xml
+*.csproj
+*.sln
+*.vbproj
+*.fsproj
+*.vcxproj
+*.cabal
+*.nimble
+Cargo.toml
+Cargo.lock
+go.mod
+go.sum
+package.json
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+tsconfig*.json
+*.eslintrc*
+*.babelrc*
+webpack.config.*
+vite.config.*
+rollup.config.*
+requirements*.txt
+Pipfile
+Pipfile.lock
+poetry.lock
+environment.yml
+setup.py
+setup.cfg
+pyproject.toml
+
+# --- 编译产物与依赖，一个都不留 ---
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+*.lib
+*.exe
+*.bin
+*.out
+*.dSYM
+*.whl
+*.egg
+*.rpm
+*.deb
+*.msi
+*.apk
+*.aar
+*.ipa
+*.wasm
+*.nupkg
+*.gem
+*.crate
+node_modules/
+__pycache__/
+.venv/
+venv/
+env/
+vendor/
+target/
+dist/
+build/
+obj/
+.gradle/
+.mvn/
+.cargo/
+Pods/
+DerivedData/
+
+# --- 运行态与路由登记，均由运行时或初始化写入 ---
+brain/runtime/state/*
+!brain/runtime/state/.gitkeep
+brain/router/*
+!brain/router/README.md
+
+# --- 各 Agent 软件初始化时写入自己的配置，点开头的目录一律不入库 ---
+/.*
+!/.gitignore
+!/.gitattributes
+!/.githooks/
+
+# --- 编辑器与系统 ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
